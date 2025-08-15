@@ -1,0 +1,96 @@
+/home/ubuntu/DroneCaio/bin/Debug/net8.0/appsettings.Development.json
+/home/ubuntu/DroneCaio/bin/Debug/net8.0/appsettings.json
+/home/ubuntu/DroneCaio/bin/Debug/net8.0/DroneCaio.staticwebassets.runtime.json
+/home/ubuntu/DroneCaio/bin/Debug/net8.0/DroneCaio
+/home/ubuntu/DroneCaio/bin/Debug/net8.0/DroneCaio.deps.json
+/home/ubuntu/DroneCaio/bin/Debug/net8.0/DroneCaio.runtimeconfig.json
+/home/ubuntu/DroneCaio/bin/Debug/net8.0/DroneCaio.dll
+/home/ubuntu/DroneCaio/bin/Debug/net8.0/DroneCaio.pdb
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/DroneCaio.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/DroneCaio.AssemblyInfoInputs.cache
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/DroneCaio.AssemblyInfo.cs
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/DroneCaio.csproj.CoreCompileInputs.cache
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/DroneCaio.MvcApplicationPartsAssemblyInfo.cache
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/DroneCaio.RazorAssemblyInfo.cache
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/DroneCaio.RazorAssemblyInfo.cs
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/staticwebassets.build.json
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/staticwebassets.development.json
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/staticwebassets/msbuild.DroneCaio.Microsoft.AspNetCore.StaticWebAssets.props
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/staticwebassets/msbuild.build.DroneCaio.props
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.DroneCaio.props
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.DroneCaio.props
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/staticwebassets.pack.json
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/scopedcss/bundle/DroneCaio.styles.css
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/scopedcss/projectbundle/DroneCaio.bundle.scp.css
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/DroneCaio.dll
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/refint/DroneCaio.dll
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/DroneCaio.pdb
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/DroneCaio.genruntimeconfig.cache
+/home/ubuntu/DroneCaio/obj/Debug/net8.0/ref/DroneCaio.dll
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\bin\Debug\net8.0\appsettings.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.staticwebassets.runtime.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.staticwebassets.endpoints.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.exe
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.deps.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.runtimeconfig.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.dll
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.pdb
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.AssemblyInfoInputs.cache
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.AssemblyInfo.cs
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.csproj.CoreCompileInputs.cache
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.RazorAssemblyInfo.cache
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.RazorAssemblyInfo.cs
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\scopedcss\bundle\DroneCaio.styles.css
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\scopedcss\projectbundle\DroneCaio.bundle.scp.css
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.dll
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\refint\DroneCaio.dll
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.pdb
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.genruntimeconfig.cache
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)\HclFly_Site_Completo\obj\Debug\net8.0\ref\DroneCaio.dll
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\bin\Debug\net8.0\appsettings.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.staticwebassets.runtime.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.staticwebassets.endpoints.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.exe
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.deps.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.runtimeconfig.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.dll
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\bin\Debug\net8.0\DroneCaio.pdb
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.AssemblyInfoInputs.cache
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.AssemblyInfo.cs
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.csproj.CoreCompileInputs.cache
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.RazorAssemblyInfo.cache
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.RazorAssemblyInfo.cs
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\scopedcss\bundle\DroneCaio.styles.css
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\scopedcss\projectbundle\DroneCaio.bundle.scp.css
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.dll
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\refint\DroneCaio.dll
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.pdb
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\DroneCaio.genruntimeconfig.cache
+C:\Users\caioc\Área de Trabalho\Site de Filmagem Aérea Drone Caio em MVC C# (2)  sem logo\HclFly_Site_Completo\obj\Debug\net8.0\ref\DroneCaio.dll

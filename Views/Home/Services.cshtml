@@ -1,0 +1,281 @@
+@model List<DroneCaio.Models.ServiceModel>
+
+@{
+    ViewData["Title"] = "Serviços - Hcl Fly";
+}
+
+<!-- Hero Section -->
+<section class="hero-section" style="min-height: 60vh;">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Nossos Serviços</h1>
+            <p class="hero-subtitle">Soluções completas em filmagem e fotografia aérea com tecnologia de ponta</p>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            @foreach (var service in Model)
+            {
+                <div class="col-lg-6 mb-5">
+                    <div class="service-card h-100">
+                        <div class="row align-items-center">
+                            <div class="col-md-3 text-center mb-3 mb-md-0">
+                                <div class="service-icon">
+                                    @if (service.Icon == "video")
+                                    {
+                                        <i class="fas fa-video"></i>
+                                    }
+                                    else if (service.Icon == "camera")
+                                    {
+                                        <i class="fas fa-camera"></i>
+                                    }
+                                    else if (service.Icon == "search")
+                                    {
+                                        <i class="fas fa-search"></i>
+                                    }
+                                    else if (service.Icon == "map")
+                                    {
+                                        <i class="fas fa-map"></i>
+                                    }
+                                    else if (service.Icon == "globe")
+                                    {
+                                        <i class="fas fa-globe"></i>
+                                    }
+                                    else if (service.Icon == "trending-up")
+                                    {
+                                        <i class="fas fa-chart-line"></i>
+                                    }
+                                </div>
+                            </div>
+                            <div class="col-md-9">
+                                <h4 class="mb-3">@service.Title</h4>
+                                <p class="text-muted mb-3">@service.Description</p>
+                                <ul class="list-unstyled">
+                                    @foreach (var feature in service.Features)
+                                    {
+                                        <li class="mb-2">
+                                            <i class="fas fa-check text-success me-2"></i>@feature
+                                        </li>
+                                    }
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- Process Section -->
+<section class="section bg-light-custom">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center mb-5">
+                <h2 class="section-title">Como Funciona</h2>
+                <p class="section-subtitle">Nosso processo simples e eficiente para garantir os melhores resultados</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="text-center">
+                    <div class="service-icon mx-auto mb-3" style="background: var(--gradient-accent);">
+                        <span class="fw-bold fs-3">1</span>
+                    </div>
+                    <h5 class="mb-3">Consulta Inicial</h5>
+                    <p class="text-muted">Conversamos sobre suas necessidades, objetivos e visão para o projeto.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="text-center">
+                    <div class="service-icon mx-auto mb-3" style="background: var(--gradient-accent);">
+                        <span class="fw-bold fs-3">2</span>
+                    </div>
+                    <h5 class="mb-3">Planejamento</h5>
+                    <p class="text-muted">Definimos locais, horários, equipamentos e todos os detalhes técnicos.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="text-center">
+                    <div class="service-icon mx-auto mb-3" style="background: var(--gradient-accent);">
+                        <span class="fw-bold fs-3">3</span>
+                    </div>
+                    <h5 class="mb-3">Execução</h5>
+                    <p class="text-muted">Realizamos as filmagens e fotografias com total segurança e qualidade.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="text-center">
+                    <div class="service-icon mx-auto mb-3" style="background: var(--gradient-accent);">
+                        <span class="fw-bold fs-3">4</span>
+                    </div>
+                    <h5 class="mb-3">Entrega</h5>
+                    <p class="text-muted">Editamos e entregamos o material final em alta qualidade e no prazo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing Section -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center mb-5">
+                <h2 class="section-title">Pacotes de Serviços</h2>
+                <p class="section-subtitle">Escolha o pacote que melhor atende às suas necessidades</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <div class="service-card text-center h-100">
+                    <div class="service-icon mx-auto">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h4 class="mb-3">Básico</h4>
+                    <div class="mb-4">
+                        <span class="h2 text-primary">R$ 299</span>
+                        <span class="text-muted">/sessão</span>
+                    </div>
+                    <ul class="list-unstyled mb-4">
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Até 1 hora de voo</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>20 fotos editadas</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Entrega em 3 dias</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Resolução Full HD</li>
+                    </ul>
+                    <a asp-controller="Home" asp-action="Quote" class="btn btn-outline-primary">Escolher Plano</a>
+                </div>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <div class="service-card text-center h-100 position-relative">
+                    <div class="position-absolute top-0 start-50 translate-middle">
+                        <span class="badge bg-accent px-3 py-2">Mais Popular</span>
+                    </div>
+                    <div class="service-icon mx-auto">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h4 class="mb-3">Profissional</h4>
+                    <div class="mb-4">
+                        <span class="h2 text-primary">R$ 599</span>
+                        <span class="text-muted">/sessão</span>
+                    </div>
+                    <ul class="list-unstyled mb-4">
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Até 2 horas de voo</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>50 fotos + 1 vídeo</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Entrega em 5 dias</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Qualidade 4K</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Edição avançada</li>
+                    </ul>
+                    <a asp-controller="Home" asp-action="Quote" class="btn btn-primary">Escolher Plano</a>
+                </div>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <div class="service-card text-center h-100">
+                    <div class="service-icon mx-auto">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h4 class="mb-3">Premium</h4>
+                    <div class="mb-4">
+                        <span class="h2 text-primary">R$ 999</span>
+                        <span class="text-muted">/sessão</span>
+                    </div>
+                    <ul class="list-unstyled mb-4">
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Voo ilimitado</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>100 fotos + 3 vídeos</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Entrega em 7 dias</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Qualidade 4K</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Tour virtual 360°</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Suporte prioritário</li>
+                    </ul>
+                    <a asp-controller="Home" asp-action="Quote" class="btn btn-outline-primary">Escolher Plano</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="section bg-light-custom">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="section-title">Perguntas Frequentes</h2>
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item mb-3 border-0 shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                Quais são os requisitos para voo de drone?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Todos os voos são realizados conforme regulamentação da ANAC. Verificamos condições meteorológicas, espaço aéreo e obtemos autorizações necessárias antes de cada operação.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item mb-3 border-0 shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                Qual é o prazo de entrega?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                O prazo varia conforme o pacote escolhido: Básico (3 dias), Profissional (5 dias), Premium (7 dias). Para projetos urgentes, consulte disponibilidade para entrega expressa.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item mb-3 border-0 shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                Vocês atendem em outras cidades?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Sim! Atendemos em toda a região metropolitana de São Paulo e cidades próximas. Para locais mais distantes, consulte condições especiais de deslocamento.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item mb-3 border-0 shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                E se o tempo não colaborar?
+                            </button>
+                        </h2>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                A segurança é prioridade. Em caso de condições meteorológicas adversas, reagendamos sem custo adicional. Monitoramos a previsão do tempo e comunicamos com antecedência.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section bg-gradient-primary text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="mb-4">Pronto para Começar?</h2>
+                <p class="lead mb-4">Solicite um orçamento personalizado e descubra como podemos ajudar seu projeto</p>
+                <div class="d-flex flex-column flex-md-row gap-3 justify-content-center">
+                    <a asp-controller="Home" asp-action="Quote" class="btn btn-accent btn-lg">
+                        <i class="fas fa-calculator me-2"></i>Solicitar Orçamento Gratuito
+                    </a>
+                    <a href="https://wa.me/5511999999999" target="_blank" class="btn btn-outline-light btn-lg">
+                        <i class="fab fa-whatsapp me-2"></i>Falar no WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+

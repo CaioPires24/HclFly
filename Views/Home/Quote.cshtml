@@ -1,0 +1,314 @@
+@model DroneCaio.Models.QuoteModel
+
+@{
+    ViewData["Title"] = "Solicitar Orçamento - Hcl Fly";
+}
+
+<!-- Hero Section -->
+<section class="hero-section" style="min-height: 60vh;">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Solicitar Orçamento</h1>
+            <p class="hero-subtitle">Conte-nos sobre seu projeto e receba uma proposta personalizada em até 24 horas</p>
+        </div>
+    </div>
+</section>
+
+<!-- Quote Form Section -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mb-5">
+                @if (TempData["Success"] != null)
+                {
+                    <div class="alert alert-success alert-dismissible fade show" role="alert">
+                        <i class="fas fa-check-circle me-2"></i>@TempData["Success"]
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                }
+                
+                <div class="service-card">
+                    <h3 class="mb-4">Informações do Projeto</h3>
+                    <form asp-action="Quote" method="post">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Name" class="form-label"></label>
+                                <input asp-for="Name" class="form-control" placeholder="Seu nome completo">
+                                <span asp-validation-for="Name" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Email" class="form-label"></label>
+                                <input asp-for="Email" class="form-control" placeholder="seu@email.com">
+                                <span asp-validation-for="Email" class="text-danger"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Phone" class="form-label"></label>
+                                <input asp-for="Phone" class="form-control" placeholder="(16)99961-7738">
+                                <span asp-validation-for="Phone" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="ServiceType" class="form-label"></label>
+                                <select asp-for="ServiceType" class="form-control">
+                                    <option value="">Selecione o tipo de serviço</option>
+                                    <option value="Filmagem Aérea">Filmagem Aérea</option>
+                                    <option value="Fotografia Aérea">Fotografia Aérea</option>
+                                    <option value="Inspeção Técnica">Inspeção Técnica</option>
+                                    <option value="Mapeamento Aéreo">Mapeamento Aéreo</option>
+                                    <option value="Tour Virtual 360°">Tour Virtual 360°</option>
+                                    <option value="Monitoramento de Obras">Monitoramento de Obras</option>
+                                    <option value="Múltiplos Serviços">Múltiplos Serviços</option>
+                                </select>
+                                <span asp-validation-for="ServiceType" class="text-danger"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="EventDate" class="form-label"></label>
+                                <input asp-for="EventDate" type="date" class="form-control">
+                                <span asp-validation-for="EventDate" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Budget" class="form-label"></label>
+                                <select asp-for="Budget" class="form-control">
+                                    <option value="">Selecione uma faixa</option>
+                                    <option value="Até R$ 500">Até R$ 500</option>
+                                    <option value="R$ 500 - R$ 1.000">R$ 500 - R$ 1.000</option>
+                                    <option value="R$ 1.000 - R$ 2.000">R$ 1.000 - R$ 2.000</option>
+                                    <option value="R$ 2.000 - R$ 5.000">R$ 2.000 - R$ 5.000</option>
+                                    <option value="Acima de R$ 5.000">Acima de R$ 5.000</option>
+                                    <option value="A definir">A definir</option>
+                                </select>
+                                <span asp-validation-for="Budget" class="text-danger"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label asp-for="Location" class="form-label"></label>
+                            <input asp-for="Location" class="form-control" placeholder="Cidade, bairro ou endereço do local">
+                            <span asp-validation-for="Location" class="text-danger"></span>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label asp-for="ProjectDescription" class="form-label"></label>
+                            <textarea asp-for="ProjectDescription" class="form-control" rows="5" placeholder="Descreva detalhadamente seu projeto: objetivos, tipo de evento, duração esperada, entregáveis desejados, etc."></textarea>
+                            <span asp-validation-for="ProjectDescription" class="text-danger"></span>
+                        </div>
+                        
+                        <div class="alert alert-info">
+                            <i class="fas fa-info-circle me-2"></i>
+                            <strong>Importante:</strong> Quanto mais detalhes você fornecer, mais preciso será nosso orçamento. Inclua informações sobre horários, duração, tipo de entrega desejada e qualquer requisito especial.
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-lg">
+                            <i class="fas fa-paper-plane me-2"></i>Solicitar Orçamento Gratuito
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="col-lg-4">
+                <div class="service-card mb-4">
+                    <h4 class="mb-4">Por Que Escolher Nossos Serviços?</h4>
+                    <div class="mb-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Orçamento Gratuito</h6>
+                                <small class="text-muted">Análise completa sem custo</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Resposta em 24h</h6>
+                                <small class="text-muted">Proposta detalhada rapidamente</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Piloto Certificado</h6>
+                                <small class="text-muted">Operações seguras e legais</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Equipamento Profissional</h6>
+                                <small class="text-muted">DJI Mavic Pro com qualidade 4K</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Seguro Responsabilidade</h6>
+                                <small class="text-muted">Proteção total para seu evento</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-card mb-4">
+                    <h5 class="mb-3">Pacotes Populares</h5>
+                    <div class="mb-3 p-3 bg-light rounded">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="mb-1">Básico</h6>
+                                <small class="text-muted">1h voo + 20 fotos</small>
+                            </div>
+                            <span class="fw-bold text-primary">R$ 299</span>
+                        </div>
+                    </div>
+                    <div class="mb-3 p-3 bg-light rounded">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="mb-1">Profissional</h6>
+                                <small class="text-muted">2h voo + 50 fotos + vídeo</small>
+                            </div>
+                            <span class="fw-bold text-primary">R$ 599</span>
+                        </div>
+                    </div>
+                    <div class="mb-3 p-3 bg-light rounded">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="mb-1">Premium</h6>
+                                <small class="text-muted">Voo ilimitado + tour 360°</small>
+                            </div>
+                            <span class="fw-bold text-primary">R$ 999</span>
+                        </div>
+                    </div>
+                    <small class="text-muted">*Valores podem variar conforme localização e complexidade</small>
+                </div>
+                
+                <div class="service-card">
+                    <h5 class="mb-3">Precisa de Ajuda?</h5>
+                    <p class="text-muted mb-3">Tem dúvidas sobre qual serviço escolher? Fale conosco!</p>
+                    <div class="d-grid gap-2">
+                        <a href="https://wa.me/5516999617738" target="_blank" class="btn btn-success">
+                            <i class="fab fa-whatsapp me-2"></i>WhatsApp
+                        </a>
+                        <a href="tel:+5516999617738" class="btn btn-outline-primary">
+                            <i class="fas fa-phone me-2"></i>Ligar Agora
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Process Section -->
+<section class="section bg-light-custom">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center mb-5">
+                <h2 class="section-title">Como Funciona o Processo</h2>
+                <p class="section-subtitle">Do orçamento à entrega final, veja como trabalhamos</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="text-center">
+                    <div class="service-icon mx-auto mb-3" style="background: var(--gradient-accent);">
+                        <span class="fw-bold fs-3">1</span>
+                    </div>
+                    <h5 class="mb-3">Solicitação</h5>
+                    <p class="text-muted">Você preenche o formulário com detalhes do seu projeto</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="text-center">
+                    <div class="service-icon mx-auto mb-3" style="background: var(--gradient-accent);">
+                        <span class="fw-bold fs-3">2</span>
+                    </div>
+                    <h5 class="mb-3">Análise</h5>
+                    <p class="text-muted">Analisamos suas necessidades e preparamos uma proposta detalhada</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="text-center">
+                    <div class="service-icon mx-auto mb-3" style="background: var(--gradient-accent);">
+                        <span class="fw-bold fs-3">3</span>
+                    </div>
+                    <h5 class="mb-3">Proposta</h5>
+                    <p class="text-muted">Enviamos orçamento completo em até 24 horas</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="text-center">
+                    <div class="service-icon mx-auto mb-3" style="background: var(--gradient-accent);">
+                        <span class="fw-bold fs-3">4</span>
+                    </div>
+                    <h5 class="mb-3">Execução</h5>
+                    <p class="text-muted">Aprovado o orçamento, agendamos e executamos o projeto</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="section-title">Dúvidas sobre Orçamento</h2>
+                <div class="accordion" id="quoteFaqAccordion">
+                    <div class="accordion-item mb-3 border-0 shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#quoteFaq1">
+                                O orçamento é realmente gratuito?
+                            </button>
+                        </h2>
+                        <div id="quoteFaq1" class="accordion-collapse collapse show" data-bs-parent="#quoteFaqAccordion">
+                            <div class="accordion-body">
+                                Sim! Não cobramos nada pela análise do projeto e elaboração da proposta. Você só paga se decidir contratar nossos serviços.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item mb-3 border-0 shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#quoteFaq2">
+                                Posso negociar os valores?
+                            </button>
+                        </h2>
+                        <div id="quoteFaq2" class="accordion-collapse collapse" data-bs-parent="#quoteFaqAccordion">
+                            <div class="accordion-body">
+                                Nossos preços são justos e competitivos. Para projetos maiores ou recorrentes, podemos avaliar condições especiais.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item mb-3 border-0 shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#quoteFaq3">
+                                Há custos extras não mencionados?
+                            </button>
+                        </h2>
+                        <div id="quoteFaq3" class="accordion-collapse collapse" data-bs-parent="#quoteFaqAccordion">
+                            <div class="accordion-body">
+                                Não! Nossos orçamentos são transparentes e incluem todos os custos. Apenas deslocamentos para cidades distantes podem ter taxa adicional.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
+
